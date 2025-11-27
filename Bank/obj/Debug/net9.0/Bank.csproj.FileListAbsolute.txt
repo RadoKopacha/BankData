@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\Coding\Bank\Bank\bin\Debug\net9.0\Bank.exe
+C:\Users\PC\Documents\Coding\Bank\Bank\bin\Debug\net9.0\Bank.deps.json
+C:\Users\PC\Documents\Coding\Bank\Bank\bin\Debug\net9.0\Bank.runtimeconfig.json
+C:\Users\PC\Documents\Coding\Bank\Bank\bin\Debug\net9.0\Bank.dll
+C:\Users\PC\Documents\Coding\Bank\Bank\bin\Debug\net9.0\Bank.pdb
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.AssemblyInfo.cs
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.dll
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\refint\Bank.dll
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.pdb
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\Bank.genruntimeconfig.cache
+C:\Users\PC\Documents\Coding\Bank\Bank\obj\Debug\net9.0\ref\Bank.dll
